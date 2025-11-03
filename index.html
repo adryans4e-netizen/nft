@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UplabsshotNFTs</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header-container">
+      <h1 class="logo">🌞 NFTs</h1>
+
+      <nav class="nav" id="navMenu">
+        <a href="#">Home</a>
+        <a href="#">Market</a>
+        <a href="#">Artists</a>
+        <a href="#">Community</a>
+        <a href="#">Wallet</a>
+        <a href="#" class="btn-signup">Sign Up</a>
+      </nav>
+
+      <div class="burger" id="burger">&#9776;</div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero container">
+    <div class="hero-text">
+      <h2>Buy and Sell Digital Art, <span class="highlight">NFT Collection</span></h2>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit amet.</p>
+      <div class="hero-buttons">
+        <button class="btn-primary">Explore</button>
+        <button class="btn-secondary">Watch Video</button>
+      </div>
+
+      <div class="stats">
+        <div><strong>80k+</strong><br>Active users</div>
+        <div><strong>27k+</strong><br>Artworks</div>
+        <div><strong>3.5k+</strong><br>Artists</div>
+      </div>
+    </div>
+
+    <div class="hero-images">
+      <div class="img-box"></div>
+      <div class="img-box small"></div>
+      <div class="img-box small"></div>
+    </div>
+  </section>
+
+  <!-- TOP GALLERIES -->
+  <section class="top-galleries container">
+    <h2>Top Galleries</h2>
+    <div class="gallery-grid">
+      <div class="gallery-card">
+        <div class="img-box large"></div>
+        <p>Vector Abstract Character</p>
+      </div>
+      <div class="gallery-card">
+        <div class="img-box large"></div>
+        <p>Amazing Character</p>
+      </div>
+      <div class="gallery-card">
+        <div class="img-box large"></div>
+        <p>Vector Abstract Character</p>
+      </div>
+    </div>
+    <button class="btn-primary see-all">See All</button>
+  </section>
+
+  <!-- TOP SELLER -->
+  <section class="top-seller container">
+    <h2>Top Seller</h2>
+    <div class="seller-grid">
+      <div class="seller-card">Riponahmed001<br><small>40 Artworks</small></div>
+      <div class="seller-card active">Mukterhossain<br><small>40 Artworks</small></div>
+      <div class="seller-card">Jalalahmed12<br><small>40 Artworks</small></div>
+      <div class="seller-card">Samiya0321<br><small>40 Artworks</small></div>
+      <div class="seller-card">Jalalahmed12<br><small>40 Artworks</small></div>
+      <div class="seller-card">Sofiyakhan54<br><small>40 Artworks</small></div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Newsletter</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit amet.</p>
+      </div>
+      <div>
+        <h3>Marketplace</h3>
+        <ul>
+          <li><a href="#">All NFTs</a></li>
+          <li><a href="#">Art</a></li>
+          <li><a href="#">Music</a></li>
+          <li><a href="#">Domain Names</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Resources</h3>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Partners</a></li>
+          <li><a href="#">Suggestions</a></li>
+          <li><a href="#">Discord</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Join Our Newsletter</h3>
+        <input type="email" placeholder="Enter email..." />
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const burger = document.getElementById('burger');
+    const navMenu = document.getElementById('navMenu');
+    burger.addEventListener('click', () => {
+      navMenu.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
